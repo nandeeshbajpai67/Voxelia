@@ -1,0 +1,6 @@
+{
+  "name": "Voxelia",
+  "description": "Offline-first 3D voxel sandbox and exploration game with procedural biomes, lighting moods, and multi-touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
